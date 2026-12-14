@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "ConsoleChatpApp": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
